@@ -1,5 +1,12 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "CohortCosts"]
+	path = CohortCosts
+	url = https://github.com/iomedhealth/omopheor
+	subdir = packages/CohortCosts
+[submodule "CohortUtilisation"]
+	path = CohortUtilisation
+	url = https://github.com/iomedhealth/omopheor
+	subdir = packages/CohortUtilisation
